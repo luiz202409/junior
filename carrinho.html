@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SneakerShop - Carrinho</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Ícones -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="top-row">
+            <button class="back-btn" onclick="location.href='index.html'">
+                <i data-lucide="chevron-left"></i> Voltar
+            </button>
+
+            <h1 class="cart-title">
+                <i data-lucide="shopping-cart"></i> Seu Carrinho
+            </h1>
+
+            <div style="width:40px;"></div>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <div class="container">
+
+        <div id="cart-list" class="cart-items"></div>
+
+        <div id="cart-summary" class="cart-summary"></div>
+
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="js/script-carrinho.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+

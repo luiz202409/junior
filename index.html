@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopeeruibe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<header>
+    <div class="header-left"></div>
+    <div class="site-title">Shopeeruibe</div>
+    <div class="header-right">
+        <button id="cart-btn">
+            <i data-lucide="shopping-cart"></i> (<span id="cart-count">0</span>)
+        </button>
+    </div>
+</header>
+
+<!-- FILTROS -->
+<div class="filters">
+    <button onclick="setCategory('Todos')">Todos</button>
+    <button onclick="setCategory('NIKE')">NIKE</button>
+    <button onclick="setCategory('FILA')">FILA</button>
+    <button onclick="setCategory('ADIDAS')">ADIDAS</button>
+    <button onclick="setCategory('SPEED')">SPEED</button>
+    <input type="text" id="search-input" placeholder="Buscar..." oninput="renderProductList()">
+</div>
+
+<!-- GRID DE PRODUTOS -->
+<main>
+    <div id="product-list" class="product-grid"></div>
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content"></div>
+</div>
+
+<!-- CARRINHO -->
+<div id="cart" class="cart">
+    <h2>Seu Carrinho</h2>
+    <div id="cart-items"></div>
+    <div id="cart-total"></div>
+    <button onclick="checkoutWhatsApp()">Finalizar Compra via WhatsApp</button>
+    <button onclick="closeCart()">Fechar Carrinho</button>
+</div>
+
+<!-- BARRA INFERIOR ESTILO APP -->
+<nav class="bottom-nav">
+    <button onclick="window.scrollTo(0,0)">
+        <i data-lucide="home"></i>
+        <span>Início</span>
+    </button>
+    <button onclick="openCart()">
+        <i data-lucide="shopping-cart"></i>
+        <span>Carrinho</span>
+    </button>
+    <button onclick="setCategory('Todos'); renderProductList()">
+        <i data-lucide="grid"></i>
+        <span>Produtos</span>
+    </button>
+    <button onclick="window.scrollTo(0,document.body.scrollHeight)">
+        <i data-lucide="user"></i>
+        <span>Perfil</span>
+    </button>
+</nav>
+
+<script src="script.js"></script>
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
